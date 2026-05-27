@@ -57,5 +57,5 @@ Handles account data:
 ## 👨‍💻 Author
 
 **MO AYAN KHAN** 
-
+---
 ```sql
